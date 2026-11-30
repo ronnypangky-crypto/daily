@@ -1,5 +1,5 @@
 {
-  "saldo": 7014939.0,
+  "saldo": 6512984.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -78,6 +78,12 @@
       "jumlah": 105560.0,
       "ket": "beli kebutuhan di superindo",
       "waktu": "30/11/2026 11:00"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 501955.0,
+      "ket": "isi token listrik + adm",
+      "waktu": "30/11/2026 11:01"
     }
   ]
 }
