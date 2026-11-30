@@ -1,5 +1,5 @@
 {
-  "saldo": 7120499.0,
+  "saldo": 7014939.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -72,6 +72,12 @@
       "jumlah": 21031.0,
       "ket": "beli shampoo clear",
       "waktu": "28/11/2026 14:49"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 105560.0,
+      "ket": "beli kebutuhan di superindo",
+      "waktu": "30/11/2026 11:00"
     }
   ]
 }
