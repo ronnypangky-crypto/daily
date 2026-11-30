@@ -1,5 +1,5 @@
 {
-  "saldo": 6012984.0,
+  "saldo": 5412984.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -90,6 +90,12 @@
       "jumlah": 500000.0,
       "ket": "tarik tunai",
       "waktu": "30/11/2026 11:02"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 600000.0,
+      "ket": "SPP mei2",
+      "waktu": "30/11/2026 13:01"
     }
   ]
 }
