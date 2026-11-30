@@ -1,5 +1,5 @@
 {
-  "saldo": 6512984.0,
+  "saldo": 6012984.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -84,6 +84,12 @@
       "jumlah": 501955.0,
       "ket": "isi token listrik + adm",
       "waktu": "30/11/2026 11:01"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 500000.0,
+      "ket": "tarik tunai",
+      "waktu": "30/11/2026 11:02"
     }
   ]
 }
