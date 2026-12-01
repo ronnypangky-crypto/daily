@@ -1,5 +1,5 @@
 {
-  "saldo": 4612984.0,
+  "saldo": 4470484.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -107,6 +107,12 @@
       "type": "keluar",
       "jumlah": 100000.0,
       "ket": "kebutuhan",
+      "waktu": "01/12/2026 09:58"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 142500.0,
+      "ket": "bayar bpjs",
       "waktu": "01/12/2026 09:58"
     }
   ]
