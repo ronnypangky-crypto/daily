@@ -1,5 +1,5 @@
 {
-  "saldo": 1365484.0,
+  "saldo": 415484.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -125,6 +125,12 @@
       "type": "keluar",
       "jumlah": 3002500.0,
       "ket": "pindah dana ke seabank",
+      "waktu": "01/12/2026 10:06"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 950000.0,
+      "ket": "bayar spp koko",
       "waktu": "01/12/2026 10:06"
     }
   ]
