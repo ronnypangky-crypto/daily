@@ -1,5 +1,5 @@
 {
-  "saldo": 4712984.0,
+  "saldo": 4612984.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -102,6 +102,12 @@
       "jumlah": 700000.0,
       "ket": "Sempoa mei2",
       "waktu": "30/11/2026 13:01"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 100000.0,
+      "ket": "kebutuhan",
+      "waktu": "01/12/2026 09:58"
     }
   ]
 }
