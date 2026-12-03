@@ -1,5 +1,5 @@
 {
-  "saldo": 334784.0,
+  "saldo": 51734.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -186,6 +186,12 @@
       "jumlah": 206000.0,
       "ket": "dari seabank",
       "waktu": "03/12/2026 10:14"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 283050.0,
+      "ket": "bayar balifiber",
+      "waktu": "03/12/2026 14:04"
     }
   ]
 }
