@@ -1,5 +1,5 @@
 {
-  "saldo": 292984.0,
+  "saldo": 220284.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -149,6 +149,12 @@
       "type": "keluar",
       "jumlah": 100000.0,
       "ket": "tarik tunai",
+      "waktu": "03/12/2026 09:44"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 72700.0,
+      "ket": "debit alfamart",
       "waktu": "03/12/2026 09:44"
     }
   ]
