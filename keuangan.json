@@ -1,5 +1,5 @@
 {
-  "saldo": 51734.0,
+  "saldo": 5734.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -192,6 +192,12 @@
       "jumlah": 283050.0,
       "ket": "bayar balifiber",
       "waktu": "03/12/2026 14:04"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 46000.0,
+      "ket": "persamaan di BCA",
+      "waktu": "03/12/2026 14:05"
     }
   ]
 }
