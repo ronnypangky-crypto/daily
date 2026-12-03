@@ -1,5 +1,5 @@
 {
-  "saldo": 412984.0,
+  "saldo": 392984.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -137,6 +137,12 @@
       "type": "keluar",
       "jumlah": 2500.0,
       "ket": "biaya transfer ke seabank",
+      "waktu": "03/12/2026 09:43"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 20000.0,
+      "ket": "admin bank",
       "waktu": "03/12/2026 09:43"
     }
   ]
