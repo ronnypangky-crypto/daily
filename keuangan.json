@@ -1,5 +1,5 @@
 {
-  "saldo": 392984.0,
+  "saldo": 292984.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -144,6 +144,12 @@
       "jumlah": 20000.0,
       "ket": "admin bank",
       "waktu": "03/12/2026 09:43"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 100000.0,
+      "ket": "tarik tunai",
+      "waktu": "03/12/2026 09:44"
     }
   ]
 }
