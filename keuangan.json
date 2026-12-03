@@ -1,5 +1,5 @@
 {
-  "saldo": -79716.0,
+  "saldo": -77216.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -168,6 +168,12 @@
       "jumlah": 150000.0,
       "ket": "tarik tunai",
       "waktu": "03/12/2026 09:45"
+    },
+    {
+      "type": "masuk",
+      "jumlah": 2500.0,
+      "ket": "sudah di potong waktu pindah dana ke seabank",
+      "waktu": "03/12/2026 09:46"
     }
   ]
 }
