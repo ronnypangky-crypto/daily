@@ -1,5 +1,5 @@
 {
-  "saldo": 5734.0,
+  "saldo": 297734.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -198,6 +198,12 @@
       "jumlah": 46000.0,
       "ket": "persamaan di BCA",
       "waktu": "03/12/2026 14:05"
+    },
+    {
+      "type": "masuk",
+      "jumlah": 292000.0,
+      "ket": "tt dari seabank",
+      "waktu": "04/12/2026 09:06"
     }
   ]
 }
