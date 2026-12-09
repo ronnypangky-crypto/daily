@@ -1,5 +1,5 @@
 {
-  "saldo": 297734.0,
+  "saldo": 47734.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -204,6 +204,12 @@
       "jumlah": 292000.0,
       "ket": "tt dari seabank",
       "waktu": "04/12/2026 09:06"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 250000.0,
+      "ket": "tarik lewat atm tgl 04",
+      "waktu": "09/12/2026 10:26"
     }
   ]
 }
