@@ -1,5 +1,5 @@
 {
-  "saldo": 47734.0,
+  "saldo": 1047734.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -210,6 +210,12 @@
       "jumlah": 250000.0,
       "ket": "tarik lewat atm tgl 04",
       "waktu": "09/12/2026 10:26"
+    },
+    {
+      "type": "masuk",
+      "jumlah": 1000000.0,
+      "ket": "pinjam aldi",
+      "waktu": "10/12/2026 09:33"
     }
   ]
 }
