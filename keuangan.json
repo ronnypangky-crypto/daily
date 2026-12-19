@@ -1,5 +1,5 @@
 {
-  "saldo": 33064.0,
+  "saldo": 783064.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -252,6 +252,12 @@
       "jumlah": 250000.0,
       "ket": "tarik tunai",
       "waktu": "18/12/2026 19:32"
+    },
+    {
+      "type": "masuk",
+      "jumlah": 750000.0,
+      "ket": "dapat transfer dari rek anak ko minto, habis tt ke seabank lain",
+      "waktu": "19/12/2026 10:26"
     }
   ]
 }
