@@ -1,5 +1,5 @@
 {
-  "saldo": 283064.0,
+  "saldo": 303064.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -264,6 +264,12 @@
       "jumlah": 500000.0,
       "ket": "tarik tunai tgl 20/12",
       "waktu": "23/12/2026 11:37"
+    },
+    {
+      "type": "masuk",
+      "jumlah": 20000.0,
+      "ket": "risna bayar ongkir tgl 19/12",
+      "waktu": "23/12/2026 11:38"
     }
   ]
 }
