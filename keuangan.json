@@ -1,5 +1,5 @@
 {
-  "saldo": 751264.0,
+  "saldo": 394664.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -286,6 +286,12 @@
     {
       "type": "keluar",
       "jumlah": 251800.0,
+      "ket": "bayar gadai tgl 26",
+      "waktu": "29/12/2026 09:49"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 356600.0,
       "ket": "bayar gadai tgl 26",
       "waktu": "29/12/2026 09:49"
     }
