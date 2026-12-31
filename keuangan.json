@@ -1,5 +1,5 @@
 {
-  "saldo": 9763995.0,
+  "saldo": 9193792.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -330,6 +330,12 @@
       "jumlah": 780669.0,
       "ket": "bayar spinjam",
       "waktu": "31/12/2026 10:58"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 570203.0,
+      "ket": "bayar spaylater",
+      "waktu": "31/12/2026 10:59"
     }
   ]
 }
