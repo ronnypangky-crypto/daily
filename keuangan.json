@@ -1,5 +1,5 @@
 {
-  "saldo": 10694664.0,
+  "saldo": 10544664.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -318,6 +318,12 @@
       "jumlah": 10650000.0,
       "ket": "gaji",
       "waktu": "31/12/2026 08:51"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 150000.0,
+      "ket": "bayar koperasi kantor transfer ke siti, siti kasih cash",
+      "waktu": "31/12/2026 09:13"
     }
   ]
 }
