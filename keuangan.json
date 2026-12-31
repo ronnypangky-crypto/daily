@@ -1,5 +1,5 @@
 {
-  "saldo": 9065141.0,
+  "saldo": 8987441.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -342,6 +342,12 @@
       "jumlah": 128651.0,
       "ket": "bayar gopay",
       "waktu": "31/12/2026 10:59"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 77700.0,
+      "ket": "bayar indosat liani",
+      "waktu": "31/12/2026 12:28"
     }
   ]
 }
