@@ -1,5 +1,5 @@
 {
-  "saldo": 5740140.0,
+  "saldo": 5660140.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -365,6 +365,12 @@
       "type": "keluar",
       "jumlah": 202901.0,
       "ket": "debit hyper beli shabu2",
+      "waktu": "02/01/2027 09:48"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 80000.0,
+      "ket": "debit beli makan hokben",
       "waktu": "02/01/2027 09:48"
     }
   ]
