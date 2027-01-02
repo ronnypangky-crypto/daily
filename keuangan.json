@@ -1,5 +1,5 @@
 {
-  "saldo": 8943041.0,
+  "saldo": 5943041.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -354,6 +354,12 @@
       "jumlah": 44400.0,
       "ket": "bayar indosat ronny",
       "waktu": "31/12/2026 12:29"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 3000000.0,
+      "ket": "tarik tunai buat bayar kontrakkan 2.7",
+      "waktu": "02/01/2027 09:47"
     }
   ]
 }
