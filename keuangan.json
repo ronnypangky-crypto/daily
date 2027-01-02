@@ -1,5 +1,5 @@
 {
-  "saldo": 1910089.0,
+  "saldo": 1710089.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -420,6 +420,12 @@
       "jumlah": 283050.0,
       "ket": "balifiber",
       "waktu": "02/01/2027 10:19"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 200000.0,
+      "ket": "bayar rinto sisa 5.6",
+      "waktu": "02/01/2027 10:37"
     }
   ]
 }
