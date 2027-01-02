@@ -1,5 +1,5 @@
 {
-  "saldo": 3143140.0,
+  "saldo": 2193139.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -407,6 +407,12 @@
       "type": "keluar",
       "jumlah": 950000.0,
       "ket": "bayar spp koko",
+      "waktu": "02/01/2027 10:17"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 950001.0,
+      "ket": "bayar adm spp koko",
       "waktu": "02/01/2027 10:17"
     }
   ]
