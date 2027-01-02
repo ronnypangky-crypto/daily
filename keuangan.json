@@ -1,5 +1,5 @@
 {
-  "saldo": 5943041.0,
+  "saldo": 5740140.0,
   "transaksi": [
     {
       "type": "masuk",
@@ -360,6 +360,12 @@
       "jumlah": 3000000.0,
       "ket": "tarik tunai buat bayar kontrakkan 2.7",
       "waktu": "02/01/2027 09:47"
+    },
+    {
+      "type": "keluar",
+      "jumlah": 202901.0,
+      "ket": "debit hyper beli shabu2",
+      "waktu": "02/01/2027 09:48"
     }
   ]
 }
